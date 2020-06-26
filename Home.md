@@ -8,7 +8,7 @@ Currently, it provides support for the following:
   * [Adaptively Sparse Transformers](https://arxiv.org/abs/1909.00015)
   * [Layerdrop](https://arxiv.org/abs/1909.11556)
 
-* Importance sampling
+* [Importance sampling](https://github.com/prajjwal1/fluence/wiki/Importance-sampling)
   * Clustering
 
 * Meta Learning
