@@ -3,7 +3,7 @@ Welcome to the fluence wiki!
 Fluence is a Pytorch based deep learning library focussed on providing computationally efficient, low resource methods and algorithms. Although the main focus is to provide support with transformers, it can be extended with other architectures as well.
 
 Currently, it provides support for the following:
-* Adaptive Methods
+* [Adaptive Methods](https://github.com/prajjwal1/fluence/wiki/Adaptive-Methods)
   * [Adaptive Attention Span](https://arxiv.org/abs/1905.07799)
   * [Adaptively Sparse Transformers](https://arxiv.org/abs/1909.00015)
   * [Layerdrop](https://arxiv.org/abs/1909.11556)
