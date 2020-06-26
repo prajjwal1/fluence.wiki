@@ -11,7 +11,7 @@ Currently, it provides support for the following:
 * [Importance sampling](https://github.com/prajjwal1/fluence/wiki/Importance-sampling)
   * Clustering
 
-* Meta Learning
+* [Meta Learning](https://github.com/prajjwal1/fluence/wiki/Meta-Learning)
   * [MAML](https://arxiv.org/abs/1703.03400)
 
 ## Installation
