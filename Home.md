@@ -24,4 +24,3 @@ For development version
 ```
 python3 setup install --user
 ```
-pip version coming soon.
