@@ -4,13 +4,13 @@ Fluence is a Pytorch based deep learning library focussed on providing computati
 
 Currently, it provides support for the following:
 * Adaptive Methods
-  * Adaptive Attention Span
-  * Adaptively Sparse Transformers
-  * Layerdrop
+  * [Adaptive Attention Span](https://arxiv.org/abs/1905.07799)
+  * [Adaptively Sparse Transformers](https://arxiv.org/abs/1909.00015)
+  * [Layerdrop](https://arxiv.org/abs/1909.11556)
 
 * Importance sampling
   * Clustering
 
 * Meta Learning
-  * MAML
+  * [MAML](https://arxiv.org/abs/1703.03400)
 
