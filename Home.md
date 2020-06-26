@@ -15,6 +15,12 @@ Currently, it provides support for the following:
   * [MAML](https://arxiv.org/abs/1703.03400)
 
 ## Installation
+For stable (recommended) version
+```
+pip3 install --user fluence
+```
+
+For development version
 ```
 python3 setup install --user
 ```
