@@ -14,3 +14,8 @@ Currently, it provides support for the following:
 * Meta Learning
   * [MAML](https://arxiv.org/abs/1703.03400)
 
+## Installation
+```
+python3 setup install --user
+```
+pip version coming soon.
