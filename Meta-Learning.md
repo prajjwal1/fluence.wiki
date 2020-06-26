@@ -19,7 +19,7 @@ dataloader = DataLoader(meta_dataset, batch_size=8, drop_last=True)
 loss = 0.
 for idx, batch in enumerate(dataloader):
     for class_sample in batch:                 # class_sample represents number of classes. In case of MNLI, this loop will run for 3 times.
-        loss += model(**class_sample)[0]
+        loss += model(**class_sample)[0]       # Transformer model returns a tuple.
         print(class_sample['input_ids'].shape) # [8, 128]
     break
 ```
