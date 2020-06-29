@@ -1,4 +1,4 @@
-## Using a MetaDataset
+### Using a MetaDataset
 
 Create a standard `GlueDataset` from transformers:
 ```
@@ -24,3 +24,5 @@ for idx, batch in enumerate(dataloader):
     break
 ```
 
+### Running MAML
+Please refer to the [examples section](https://github.com/prajjwal1/fluence/tree/master/examples)
