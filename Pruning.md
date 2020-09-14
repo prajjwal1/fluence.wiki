@@ -21,7 +21,7 @@ class LeNet(nn.Module):
 
 model = LeNet()
 ```
-Now we will use Fluence's Pruner
+Now we will use Fluence's Pruner to create pruning processor.
 ```
 from fluence.prune import Pruner
 ```
@@ -37,4 +37,9 @@ You can define which type of pruning you want.
 To make pruning permanent, 
 ```
 prune_proc.make_permanent()
+```
+
+Get the pruned model
+```
+model = prune_proc.model
 ```
