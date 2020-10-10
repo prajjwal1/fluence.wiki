@@ -23,6 +23,3 @@ for idx, batch in enumerate(dataloader):
         print(class_sample['input_ids'].shape) # [8, 128]
     break
 ```
-
-### Running MAML
-Please refer to the [examples section](https://github.com/prajjwal1/fluence/tree/master/examples)
